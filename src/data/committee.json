@@ -1,0 +1,315 @@
+[
+  {
+    "group": "General Chair",
+    "members": [
+      {
+        "name": "Md Kamrul Hasan",
+        "org": "Universiti Kebangsaan Malaysia (UKM), Malaysia"
+      },
+      {
+        "name": "Bishwajeet Pandey",
+        "org": "GL Bajaj Institute of Technology and Management, India"
+      }
+    ]
+  },
+  {
+    "group": "Technical Program Chair",
+    "members": [
+      {
+        "name": "Muhammad Atif",
+        "org": "Editor (JISR-C), SZABIST University, Pakistan"
+      },
+      {
+        "name": "Ummi Azizah Rachmawati",
+        "org": "Dean, Faculty of IT, Yarsi University, Indonesia"
+      }
+    ]
+  },
+  {
+    "group": "Keynote Speaker",
+    "members": [
+      {
+        "name": "Prof D M Akbar Hussain",
+        "org": "Aalborg University, Denmark"
+      },
+      {
+        "name": "Prof Bishwajeet Pandey",
+        "org": "GLBITM, Greater Noida, India"
+      },
+      {
+        "name": "Prof BS Chowdhry",
+        "org": "Mehran University of Engineering and Technology, Pakistan"
+      },
+      {
+        "name": "Prof Arthur James Swart",
+        "org": "Central University of Technology, Free State, South Africa"
+      },
+      {
+        "name": "Prof M K Hasan",
+        "org": "Cyber Security Center, Universiti Kebangsaan Malaysia (UKM)"
+      },
+      {
+        "name": "Prof Manmohan Shukla",
+        "org": "Group Director, Pranveer Singh Institute of Technology, Kanpur, India"
+      },
+      {
+        "name": "Mr Anurag Reddy Ekkati",
+        "org": "Sr. Principal Architect and Software Engineer, Palo Alto Networks, United States"
+      }
+    ]
+  },
+  {
+    "group": "International Programme Committee",
+    "members": [
+      {
+        "name": "Linga Reddy Alva",
+        "org": "IT Spin Inc, USA"
+      },
+      {
+        "name": "Aisha Junejo",
+        "org": "School of Computer Science and Mathematics, Keele University, UK"
+      },
+      {
+        "name": "Anurag Ekkati",
+        "org": "Principal Software Engineer, Palo Alto, USA"
+      },
+      {
+        "name": "Naveen Chilamkurti",
+        "org": "La Trobe University, Melbourne, Australia"
+      },
+      {
+        "name": "Nixalkumar Patel",
+        "org": "LG Electronics, New Jersey, United States"
+      },
+      {
+        "name": "James Swart",
+        "org": "Central University of Technology, South Africa"
+      },
+      {
+        "name": "Vladimir Ivanov",
+        "org": "Herzen State Pedagogical University of Russia, St Petersburg, Russia"
+      },
+      {
+        "name": "Ciro Rodriguez Rodriguez",
+        "org": "National University of San Marcos, Lima, Peru"
+      },
+      {
+        "name": "Azeddine KHIAT",
+        "org": "Hassan II University of Casablanca, Morocco"
+      },
+      {
+        "name": "Kotsyuba Igor Yuryevich",
+        "org": "ITMO University, Saint Petersburg, Russia"
+      },
+      {
+        "name": "Amit Kant Pandit",
+        "org": "Shri Mata Vaishno Devi University (SMVDU), Katra, J&K, India"
+      },
+      {
+        "name": "Ayoub BAHNASSE",
+        "org": "Hassan II University of Casablanca, Morocco"
+      }
+    ]
+  },
+  {
+    "group": "Advisory / Steering Committee",
+    "members": [
+      {
+        "name": "Krishnaveni Palanivelu",
+        "org": "SVP, Cybersecurity Architect, Texas, USA"
+      },
+      {
+        "name": "Abdul Razaque",
+        "org": "Arkansas Tech University, Arkansas, USA"
+      },
+      {
+        "name": "Pranjal Sharma",
+        "org": "Oracle, USA"
+      },
+      {
+        "name": "Enrique Nava",
+        "org": "University of Malaga, Spain"
+      },
+      {
+        "name": "Vaishnavi Gudur",
+        "org": "Senior Software Engineer, Microsoft & IEEE Member, Seattle, USA"
+      },
+      {
+        "name": "Aurobindo Kar",
+        "org": "Galgotia University, India"
+      },
+      {
+        "name": "Advait Patel",
+        "org": "Broadcom, USA"
+      },
+      {
+        "name": "Sumit Kumar Banshal",
+        "org": "Alliance University, Bangalore, India"
+      },
+      {
+        "name": "Rakesh Pai",
+        "org": "Meta (Facebook), USA"
+      },
+      {
+        "name": "Nandita Giri",
+        "org": "Software Engineer, Microsoft, USA"
+      },
+      {
+        "name": "M V Panduranga Rao",
+        "org": "Jain University, Bangalore, India"
+      },
+      {
+        "name": "Shalini Sudarsan",
+        "org": "DevOps Engineering Manager, Kindercare Learning Companies"
+      },
+      {
+        "name": "Bhawani Shankar Chowdhry",
+        "org": "Lakehead University, Canada"
+      },
+      {
+        "name": "Milankumar Rana",
+        "org": "Sr Cloud Engineer, FedEx, Plano, USA"
+      },
+      {
+        "name": "Ramjee Prasad",
+        "org": "Arhus University, Denmark"
+      },
+      {
+        "name": "Bhushan Chavan",
+        "org": "Director of Engineering Identity Access Management at MRI, USA"
+      },
+      {
+        "name": "Swarn Singh",
+        "org": "Sri Venkateswara College, Delhi University, India"
+      },
+      {
+        "name": "Bhagwan Das",
+        "org": "Torrens University Australia, Melbourne, Victoria, Australia"
+      },
+      {
+        "name": "Sunnykumar Kamani",
+        "org": "Softsages Technology, USA"
+      },
+      {
+        "name": "Rosa Huaraca Aparco",
+        "org": "Universidad Cesar Vallejo, Lima, Peru"
+      }
+    ]
+  },
+  {
+    "group": "Hospitality Committee",
+    "members": [
+      {
+        "name": "Pushpanjali Pandey",
+        "org": "Gyancity Research Consultancy, India"
+      },
+      {
+        "name": "Sri Chusri Haryanti",
+        "org": "Universitas YARSI, Jakarta, Indonesia"
+      },
+      {
+        "name": "Nova Eka Diana",
+        "org": "Faculty of Information Technology, Universitas YARSI, Jakarta, Indonesia"
+      }
+    ]
+  },
+  {
+    "group": "Industrial Liaison and Workshop Chairs",
+    "members": [
+      {
+        "name": "Rajani Kant",
+        "org": "Andavi Solutions, Phoenix, USA"
+      },
+      {
+        "name": "Aarushi Agarwal",
+        "org": "Intel, USA"
+      },
+      {
+        "name": "Biky Chouhan",
+        "org": "Chandigarh University, India"
+      }
+    ]
+  },
+  {
+    "group": "Technical Programme Committee",
+    "members": [
+      {
+        "name": "Kapal Dev",
+        "org": "MTU, Ireland"
+      },
+      {
+        "name": "Wan Abu Bakar Aezwani",
+        "org": "University of Sultan Zainal Abidin, Malaysia"
+      },
+      {
+        "name": "Javid Iqbal",
+        "org": "Sunway University, Malaysia"
+      },
+      {
+        "name": "Ahmad Fadzil Ismail",
+        "org": "International Islamic University Malaysia"
+      },
+      {
+        "name": "Mohsin Jamil",
+        "org": "Department of Engineering, Faculty of Mathematics and Science, Brock University, Canada"
+      },
+      {
+        "name": "Shayla Islam",
+        "org": "UCSI University, Kuala Lumpur, Malaysia"
+      },
+      {
+        "name": "Thomas Newe",
+        "org": "University of Limerick, Limerick, Ireland"
+      },
+      {
+        "name": "Lubna Luxmi Dhirani",
+        "org": "University of Limerick, Limerick, Ireland"
+      },
+      {
+        "name": "Nor Shahida Mohd Shah",
+        "org": "Universiti Tun Hussein Onn Malaysia (UTHM), Malaysia"
+      },
+      {
+        "name": "Zain Anwar Ali",
+        "org": "Beijing Normal University, Beijing, China"
+      },
+      {
+        "name": "Rajina Binti M A Raj Mohamed",
+        "org": "Universiti Tenaga Nasional (UNITEN), Malaysia"
+      },
+      {
+        "name": "Alex Pacheco",
+        "org": "Canete National University, Peru"
+      },
+      {
+        "name": "Aitolkyn Kulmuratova",
+        "org": "Astana IT University, Kazakhstan"
+      },
+      {
+        "name": "Laura Aldasheva",
+        "org": "Astana IT University, Kazakhstan"
+      },
+      {
+        "name": "Neeraj Bisht",
+        "org": "Birla Institute of Applied Sciences, Bhimtal, India"
+      },
+      {
+        "name": "Yousef Abu Baker El-Ebiary",
+        "org": "Universiti Sultan Zainal Abidin (UniSZA), Malaysia"
+      }
+    ]
+  },
+  {
+    "group": "Conveners",
+    "members": [
+      {
+        "name": "Keshav Kumar",
+        "org": "Gyancity Research Consultancy, India"
+      },
+      {
+        "name": "Pushpanjali Pandey",
+        "org": "Gyancity Research Consultancy, India"
+      }
+    ]
+  }
+]

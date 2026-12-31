@@ -1,0 +1,167 @@
+{
+  "speakers": [
+    {
+      "name": "Prof D M Akbar Hussain",
+      "org": "Aalborg University, Denmark",
+      "url": "https://icgcet.org/keynote.html#modal-one",
+      "photo": "",
+      "brief": ""
+    },
+    {
+      "name": "Prof Bishwajeet Pandey",
+      "org": "GLBITM, Greater Noida, India",
+      "url": "https://icgcet.org/keynote.html#modal-two",
+      "photo": "",
+      "brief": ""
+    },
+    {
+      "name": "Prof BS Chowdhry",
+      "org": "Mehran University of Engineering and Technology, Pakistan",
+      "url": "https://icgcet.org/keynote.html#modal-three",
+      "photo": "",
+      "brief": ""
+    },
+    {
+      "name": "Prof Arthur James Swart",
+      "org": "Central University of Technology, Free State, South Africa",
+      "url": "https://icgcet.org/keynote.html#modal-four",
+      "photo": "",
+      "brief": ""
+    },
+    {
+      "name": "Prof M K Hasan",
+      "org": "Cyber Security Center, Universiti Kebangsaan Malaysia (UKM)",
+      "url": "https://icgcet.org/keynote.html#modal-five",
+      "photo": "",
+      "brief": ""
+    },
+    {
+      "name": "Prof Manmohan Shukla",
+      "org": "Group Director, Pranveer Singh Institute of Technology, Kanpur, India",
+      "url": "https://icgcet.org/keynote.html#modal-six",
+      "photo": "",
+      "brief": ""
+    },
+    {
+      "name": "Mr Anurag Reddy Ekkati",
+      "org": "Sr. Principal Architect and Software Engineer, Palo Alto Networks, United States",
+      "url": "https://icgcet.org/keynote.html#modal-seven",
+      "photo": "",
+      "brief": ""
+    }
+  ],
+  "sessions": [
+    {
+      "day": "d1",
+      "slot": "From 09:00",
+      "type": "Networking",
+      "title": "Registration and welcome reception",
+      "detail": "Entry cards and conference folders"
+    },
+    {
+      "day": "d1",
+      "slot": "Morning",
+      "type": "Keynote",
+      "title": "Inaugural session and keynote addresses",
+      "detail": "Opening remarks from the General Chairs"
+    },
+    {
+      "day": "d1",
+      "slot": "Mid-morning",
+      "type": "Break",
+      "title": "Coffee and snacks",
+      "detail": "Included in every registration"
+    },
+    {
+      "day": "d1",
+      "slot": "Midday",
+      "type": "Lunch",
+      "title": "Conference lunch",
+      "detail": "Included in every registration"
+    },
+    {
+      "day": "d1",
+      "slot": "Afternoon",
+      "type": "Session",
+      "title": "Paper presentations",
+      "detail": "Author and presenter talks across the research tracks"
+    },
+    {
+      "day": "d2",
+      "slot": "Morning",
+      "type": "Keynote",
+      "title": "Keynote addresses",
+      "detail": "Invited speakers"
+    },
+    {
+      "day": "d2",
+      "slot": "Mid-morning",
+      "type": "Break",
+      "title": "Coffee and snacks",
+      "detail": "Included in every registration"
+    },
+    {
+      "day": "d2",
+      "slot": "Late morning",
+      "type": "Session",
+      "title": "Paper presentations",
+      "detail": "Author and presenter talks across the research tracks"
+    },
+    {
+      "day": "d2",
+      "slot": "Midday",
+      "type": "Lunch",
+      "title": "Conference lunch",
+      "detail": "Included in every registration"
+    },
+    {
+      "day": "d2",
+      "slot": "Afternoon",
+      "type": "Networking",
+      "title": "Best Paper Award and closing",
+      "detail": "USD 500 prize for one paper, followed by certificates"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Crossref",
+      "url": "http://www.crossref.org/",
+      "photo": ""
+    },
+    {
+      "name": "Scopus",
+      "url": "http://www.scopus.com/",
+      "photo": ""
+    },
+    {
+      "name": "IMCES",
+      "url": "http://imces.tech/",
+      "photo": ""
+    },
+    {
+      "name": "Universitas Teknologi Bandung (UTB)",
+      "url": "https://www.utb-univ.ac.id/",
+      "photo": ""
+    },
+    {
+      "name": "Gyancity Research Consultancy",
+      "url": "http://www.gyancity.com/",
+      "photo": ""
+    },
+    {
+      "name": "Universitas YARSI",
+      "url": "https://www.yarsi.ac.id/",
+      "photo": ""
+    },
+    {
+      "name": "RTCSE",
+      "url": "http://www.rtcse.org/",
+      "photo": ""
+    },
+    {
+      "name": "Aalborg University Esbjerg",
+      "url": "http://www.en.esbjerg.aau.dk/",
+      "photo": ""
+    }
+  ]
+}
